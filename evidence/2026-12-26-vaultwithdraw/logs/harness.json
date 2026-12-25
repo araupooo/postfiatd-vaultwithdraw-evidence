@@ -1,0 +1,259 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type69_delegatable_required_optional_fields",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_single_asset_vault_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_universal_only_specific_bit_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_zero_vault_id_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_zero_amount_bad_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_negative_amount_bad_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_zero_destination_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_destination_absent_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_destination_present_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_order_vault_id_before_amount_and_destination",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_order_amount_before_destination",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_missing_vault_no_entry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_wrong_asset",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_vault_asset_amount_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_share_amount_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_can_transfer_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_invalid_withdrawal_policy_tef_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_can_withdraw_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_self_destination_weak_auth",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_other_destination_strong_auth",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_require_auth_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_frozen_destination_asset_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_frozen_submitter_share_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_destination_defaults_to_account",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_missing_before_wrong_asset",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_wrong_asset_before_can_transfer",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_can_transfer_before_policy",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_policy_before_can_withdraw",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_can_withdraw_before_auth_and_frozen",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_auth_before_frozen",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_frozen_destination_before_frozen_share",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_vault_tef_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_share_issuance_tef_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_private_vault_flag_not_checked",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_fixed_assets_variable_shares_accounting",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_fixed_assets_shares_conversion_failure",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_fixed_assets_zero_shares_precision_loss",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_fixed_assets_assets_conversion_failure",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_fixed_shares_variable_assets",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_fixed_shares_assets_conversion_failure",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_other_asset_tef_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_conversion_overflow_path_dry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_insufficient_shares_held",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_exact_shares_held_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_insufficient_available_despite_total",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_exact_available_zeroes_available_and_reduces_total",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_share_send_to_vault_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_remove_empty_holding_and_has_obligations_ignored",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_remove_other_error_passthrough_and_owner_skips_removal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_do_withdraw_passthrough_and_success",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "fc9f19d5f8ebced13b96689876709e6f23d7838a00fec9328cc802016c0b2048",
+  "overall_pass": true,
+  "passed": 50,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 50
+}
